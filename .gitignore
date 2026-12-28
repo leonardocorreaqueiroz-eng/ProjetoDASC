@@ -12,3 +12,5 @@ test-results/
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+# Prisma generated files
+/src/generated/
