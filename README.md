@@ -27,9 +27,20 @@ No Mac ou Linux, troque `copy` por `cp`.
 
 | Comando | O que faz |
 |---|---|
-| `pnpm db:up` | Liga o banco e espera ficar pronto |
-| `pnpm db:down` | Desliga o banco, sem apagar os dados |
-| `pnpm db:logs` | Mostra os logs do banco |
+| `pnpm db:up` | Inicia o banco de dados em segundo plano e aguarda ele ficar pronto |
+| `pnpm db:down` | Para e remove os contêineres e a rede do Docker Compose, preservando os dados armazenados em volumes |
+| `pnpm db:logs` | Exibe continuamente os logs do serviço `db` |
+| `pnpm postinstall` | Gera o Prisma Client automaticamente após a instalação das dependências |
+| `pnpm db:migrate` | Cria e aplica migrations em ambiente de desenvolvimento |
+| `pnpm db:deploy` | Aplica as migrations pendentes, sem criar novas |
+| `pnpm db:seed` | Executa o script de seed para popular o banco de dados |
+| `pnpm db:studio` | Abre o Prisma Studio para visualizar e gerenciar os dados |
+| `pnpm lint` | Executa o ESLint para analisar o código |
+| `pnpm typecheck` | Verifica os tipos TypeScript sem gerar arquivos |
+| `pnpm dev` | Inicia o servidor Next.js em modo de desenvolvimento |
+| `pnpm build` | Gera a versão de produção da aplicação |
+| `pnpm start` | Inicia o servidor Next.js em modo de produção |
+| `pnpm test` | Executa os testes automatizados com Vitest |
 
 ## Como contribuir
 
@@ -49,4 +60,4 @@ Nunca envie o arquivo `.env` nem senhas para o repositório.
 
 ## Integrantes:
 
-- Wenesley Azevedo **(`QA`)**
+- Leonardo Corrêa Queiroz **(`Backend`)**
