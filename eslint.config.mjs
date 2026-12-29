@@ -6,9 +6,13 @@ export default tseslint.config(
   {
     ignores: [
       "node_modules/**",
-      "src/generated/**",
-      "coverage/**",
+      ".next/**",
+      "out/**",
+      "build/**",
       "dist/**",
+      "coverage/**",
+      "next-env.d.ts",
+      "src/generated/**",
     ],
   },
   js.configs.recommended,
